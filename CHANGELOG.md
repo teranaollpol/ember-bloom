@@ -1,2 +1,3 @@
 # Changelog
 
+- 2025-07-21: improve error handling in deploy script

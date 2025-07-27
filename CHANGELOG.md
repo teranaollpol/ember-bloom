@@ -4,3 +4,4 @@
 - 2025-07-24: add frontend skeleton
 - 2025-07-26: wire up wallet connect
 - 2025-07-27: update license headers
+- 2025-07-27: tweak gas limits in config

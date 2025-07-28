@@ -6,3 +6,4 @@
 - 2025-07-27: update license headers
 - 2025-07-27: tweak gas limits in config
 - 2025-07-28: improve error handling in deploy script
+- 2025-07-28: bump dependency versions

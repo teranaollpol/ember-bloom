@@ -9,3 +9,4 @@
 - 2025-07-28: bump dependency versions
 - 2025-07-30: reduce contract size
 - 2025-08-03: improve error handling in deploy script
+- 2025-08-25: update contract compiler

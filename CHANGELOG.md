@@ -11,3 +11,4 @@
 - 2025-08-03: improve error handling in deploy script
 - 2025-08-25: update contract compiler
 - 2025-08-25: add tests for the allowlist
+- 2025-08-31: add security notes

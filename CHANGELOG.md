@@ -12,3 +12,4 @@
 - 2025-08-25: update contract compiler
 - 2025-08-25: add tests for the allowlist
 - 2025-08-31: add security notes
+- 2025-08-31: add collection config

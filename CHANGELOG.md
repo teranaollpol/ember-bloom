@@ -14,3 +14,4 @@
 - 2025-08-31: add security notes
 - 2025-08-31: add collection config
 - 2025-08-31: update license headers
+- 2025-09-01: tweak gas limits in config

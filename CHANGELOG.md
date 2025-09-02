@@ -17,3 +17,4 @@
 - 2025-09-01: tweak gas limits in config
 - 2025-09-01: add collection config
 - 2025-09-01: add CI workflow
+- 2025-09-02: bump dependency versions

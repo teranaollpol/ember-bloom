@@ -20,3 +20,4 @@
 - 2025-09-02: bump dependency versions
 - 2025-09-03: document deployment steps
 - 2025-09-03: add metadata generation script
+- 2025-09-03: clean up unused imports

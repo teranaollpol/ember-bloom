@@ -19,3 +19,4 @@
 - 2025-09-01: add CI workflow
 - 2025-09-02: bump dependency versions
 - 2025-09-03: document deployment steps
+- 2025-09-03: add metadata generation script

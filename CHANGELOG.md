@@ -22,3 +22,4 @@
 - 2025-09-03: add metadata generation script
 - 2025-09-03: clean up unused imports
 - 2025-09-06: fix royalty calculation
+- 2025-09-06: add events for tracking

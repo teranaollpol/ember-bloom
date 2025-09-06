@@ -21,3 +21,4 @@
 - 2025-09-03: document deployment steps
 - 2025-09-03: add metadata generation script
 - 2025-09-03: clean up unused imports
+- 2025-09-06: fix royalty calculation

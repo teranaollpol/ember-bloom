@@ -26,3 +26,4 @@
 - 2025-09-15: fix nonce handling in mint
 - 2025-09-16: add CI workflow
 - 2025-09-20: add collection config
+- 2025-09-22: add .env.example

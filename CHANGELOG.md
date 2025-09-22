@@ -27,3 +27,4 @@
 - 2025-09-16: add CI workflow
 - 2025-09-20: add collection config
 - 2025-09-22: add .env.example
+- 2025-09-22: add CI workflow

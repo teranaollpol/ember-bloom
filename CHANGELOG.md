@@ -30,3 +30,4 @@
 - 2025-09-22: add CI workflow
 - 2025-09-24: add events for tracking
 - 2025-09-24: add collection config
+- 2025-09-24: add initial project scaffold

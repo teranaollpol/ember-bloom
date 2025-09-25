@@ -31,3 +31,4 @@
 - 2025-09-24: add events for tracking
 - 2025-09-24: add collection config
 - 2025-09-24: add initial project scaffold
+- 2025-09-25: wire up wallet connect

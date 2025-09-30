@@ -32,3 +32,4 @@
 - 2025-09-24: add collection config
 - 2025-09-24: add initial project scaffold
 - 2025-09-25: wire up wallet connect
+- 2025-09-30: fix royalty calculation

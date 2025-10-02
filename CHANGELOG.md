@@ -34,3 +34,4 @@
 - 2025-09-25: wire up wallet connect
 - 2025-09-30: fix royalty calculation
 - 2025-09-30: add .env.example
+- 2025-10-02: add metadata generation script

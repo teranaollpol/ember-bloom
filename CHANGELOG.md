@@ -38,3 +38,4 @@
 - 2025-10-04: optimize tokenURI loop
 - 2025-10-05: improve error handling in deploy script
 - 2025-10-05: refactor contract for gas efficiency
+- 2025-10-05: refactor contract for gas efficiency

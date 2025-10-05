@@ -36,3 +36,4 @@
 - 2025-09-30: add .env.example
 - 2025-10-02: add metadata generation script
 - 2025-10-04: optimize tokenURI loop
+- 2025-10-05: improve error handling in deploy script

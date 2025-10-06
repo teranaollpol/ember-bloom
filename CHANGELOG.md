@@ -41,3 +41,4 @@
 - 2025-10-05: refactor contract for gas efficiency
 - 2025-10-06: improve error handling in deploy script
 - 2025-10-06: wire up wallet connect
+- 2025-10-06: add security notes

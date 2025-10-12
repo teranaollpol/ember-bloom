@@ -43,3 +43,4 @@
 - 2025-10-06: wire up wallet connect
 - 2025-10-06: add security notes
 - 2025-10-12: wire up wallet connect
+- 2025-10-12: style landing page

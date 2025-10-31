@@ -48,3 +48,4 @@
 - 2025-10-29: improve error handling in deploy script
 - 2025-10-31: reduce contract size
 - 2025-10-31: tweak gas limits in config
+- 2025-10-31: improve error handling in deploy script

@@ -53,3 +53,4 @@
 - 2025-11-07: add metadata generation script
 - 2025-11-07: add collection config
 - 2025-11-08: improve error handling in deploy script
+- 2025-11-08: update license headers

@@ -55,3 +55,4 @@
 - 2025-11-08: improve error handling in deploy script
 - 2025-11-08: update license headers
 - 2025-11-08: add initial project scaffold
+- 2025-11-19: add opensea metadata fields

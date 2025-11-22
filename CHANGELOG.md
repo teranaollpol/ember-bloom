@@ -58,3 +58,4 @@
 - 2025-11-19: add opensea metadata fields
 - 2025-11-22: add frontend skeleton
 - 2025-11-22: add tests for the allowlist
+- 2025-11-22: reduce contract size

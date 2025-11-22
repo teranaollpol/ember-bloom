@@ -56,3 +56,4 @@
 - 2025-11-08: update license headers
 - 2025-11-08: add initial project scaffold
 - 2025-11-19: add opensea metadata fields
+- 2025-11-22: add frontend skeleton

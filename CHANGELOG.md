@@ -59,3 +59,4 @@
 - 2025-11-22: add frontend skeleton
 - 2025-11-22: add tests for the allowlist
 - 2025-11-22: reduce contract size
+- 2025-11-24: add initial project scaffold
